@@ -24,8 +24,8 @@ Clone the repository:
 bash
 Copy
 Edit
-git clone https://github.com/Shehzad25/email-spam-classifier.git
-cd email-spam-classifier
+search https://github.com/cr7rushi/Email_spam_detector/edit/main/README.md
+
 Install dependencies:
 bash
 Copy
